@@ -1,16 +1,18 @@
-## Hi there 👋
+## Cześć, tu SoftOpinie.pl 👋
 
-<!--
-**softopinie/softopinie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Niezależny polski serwis testujący narzędzia B2B SaaS, hosting NVMe, VPN, menedżery haseł, edytory SEO/AI oraz programy do fakturowania i KSeF.
 
-Here are some ideas to get you started:
+Za projektem stoi **Kamil Blaut** (ponad 6 lat doświadczenia w projektach RLHF, ocenie modeli językowych i QA oprogramowania). Zamiast przepisywać ulotki producentów, przeklikujemy realne koszyki z polskim VAT, sprawdzamy stawki odnowień i mierzymy wydajność w praktyce.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Najważniejsze projekty i zasoby
+
+* 🇵🇱 **[awesome-polish-saas](https://github.com/softopinie/awesome-polish-saas)**: Otwarta, regularnie aktualizowana lista narzędzi SaaS, hostingu, VPN i KSeF dla polskich firm z realnymi cenami w PLN.
+* 🌐 **Portal i pełne testy:** [softopinie.pl](https://softopinie.pl/)
+* 🔥 **Raport Black Friday 2026:** [Zweryfikowane promocje SaaS, VPN i hostingu](https://softopinie.pl/black-friday-saas-2026/)
+* 🔐 **Nowy ranking:** [NordPass vs 1Password vs Bitwarden (2026)](https://softopinie.pl/nordpass-vs-1password-vs-bitwarden-2026/)
+* ⚡ **Test serwerów:** [Seohost vs LH.pl: testy NVMe i WooCommerce](https://softopinie.pl/seohost-vs-lh-pl-2026/)
+
+### Kontakt
+
+* Redakcja i zgłoszenia narzędzi do testów: `tiblancior@gmail.com`
+* Profil autora: [LinkedIn](https://www.linkedin.com/in/kamil-blaut-4782833a6/) | [O Autorze](https://softopinie.pl/o-autorze/)
